@@ -117,6 +117,11 @@ main {
     align-items: center;
 }
 
+.intro-text .contact-location {
+    margin: -10px 0 0;
+    font-size: 15px;
+}
+
 .contact svg {
     margin-right: 10px;
 }
@@ -131,6 +136,84 @@ hr {
     width: 80%;
     margin: 10px auto;
     border: 1px solid #ccc;
+}
+
+.cv-section {
+    width: 80%;
+    max-width: 900px;
+    margin: 18px auto 24px;
+}
+
+.cv-section h2 {
+    text-align: center;
+    margin: 0 0 20px;
+    font-size: 25px;
+}
+
+.cv-entry {
+    margin: 0 0 20px;
+    font-size: 16px;
+    line-height: 1.55;
+}
+
+.cv-entry-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 14px;
+    font-size: 18px;
+}
+
+.cv-entry-heading span {
+    flex: 0 0 auto;
+    font-size: 15px;
+    font-weight: normal;
+}
+
+.cv-entry-subtitle {
+    margin: 4px 0 8px;
+    font-style: italic;
+}
+
+.cv-entry p {
+    margin: 6px 0;
+}
+
+.cv-entry ul {
+    margin: 6px 0 0;
+    padding-left: 22px;
+    font-size: 15px;
+}
+
+@media (max-width: 700px) {
+    .intro-container {
+        width: 92%;
+        flex-direction: column;
+        text-align: center;
+        padding: 10px;
+    }
+
+    .avatar {
+        margin: 0 0 20px;
+    }
+
+    .contact {
+        justify-content: center;
+    }
+
+    .intro-text .contact-location {
+        text-align: center;
+        margin-top: 0;
+    }
+
+    .cv-section {
+        width: 92%;
+    }
+
+    .cv-entry-heading {
+        flex-direction: column;
+        gap: 2px;
+    }
 }
 
 .education-background h1 {
